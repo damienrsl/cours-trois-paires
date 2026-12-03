@@ -1,6 +1,6 @@
 {
  "titre": "Boots, mocassin, derby",
- "meta": "Cours · Chaussures classiques · 20 min",
+ "meta": "Cours · Chaussures classiques · 25 min",
  "chapo": "Ce qu'il faut savoir sur chacune des trois paires, comment juger une chaussure en quatre points, et les références précises à citer, avec leurs prix relevés le 3 décembre 2026.",
  "img": "img/",
  "photo_une": {
@@ -11,7 +11,7 @@
  "credits": [
   "Tricker's Robert derby shoes in brown suede, Nick-D, CC BY-SA 4.0",
   "Leather Goodyear welt example, Best For My Feet, CC BY-SA 4.0",
-  "Red Wing Shoe Boot Factory 32, Axiom71, CC BY 3.0",
+  "Timberland 6 inch boots, Dough4872, domaine public",
   "Hiking Boots (51079648778), ajay_suresh, CC BY 2.0",
   "Presidio Loafer, Robert Sheie, CC BY 2.0",
   "Shoe-Blucher-Black with rubber sole, Wikipedia-ce, CC0",
@@ -27,11 +27,11 @@
     "t": "choses à lire sur une paire avant la marque : le montage, le cuir, la semelle, et si elle se répare."
    },
    "paras": [
-    "La boots, c'est ta paire de pluie, de froid et de week-end. Work boot ou hiking boot : même rôle, deux allures. Le mocassin, c'est la paire sans lacets, celle des jours secs, et de l'hiver si sa semelle est en gomme. Le derby, c'est la paire à lacets qui va du jean au pantalon de costume.",
+    "La boots, c'est ta paire de pluie, de froid et de week-end. Work boot, duck boot ou hiking boot : même rôle, trois allures. Le mocassin, c'est la paire sans lacets, celle des jours secs, et de l'hiver si sa semelle est en gomme. Le derby, c'est la paire à lacets qui va du jean au pantalon de costume.",
     "Ce qui sépare une bonne paire d'une mauvaise tient en quatre points, les mêmes pour les trois. Le montage : comment la semelle tient. Le cuir : ce que sa surface a subi. La semelle : cuir ou gomme. La réparation : est-ce qu'un cordonnier peut la refaire. Le chapitre suivant les explique.",
-    "Côté prix, trois étages. Autour de 200 € : Dr. Martens, Meermin, Bexley, Kleman. Autour de 400 à 500 € : les paires faites aux États-Unis ou en France, Red Wing et Paraboot. Au-dessus de 700 € : les maisons de Limoges et de Northampton, J.M. Weston, Crockett & Jones, Tricker's."
+    "Côté prix, trois étages. Autour de 200 € : Timberland, Meermin, Bexley, Kleman. Autour de 450 à 550 € : Diemme, faite en Italie, et Paraboot, faite en France. Au-dessus de 700 € : les maisons de Limoges et de Northampton, J.M. Weston, Crockett & Jones, Tricker's."
    ],
-   "note": "Trois paires, c'est un raisonnement, pas une étude : aucune source ne teste ce chiffre. Les trois lignes du tableau sont des exemples pour situer les budgets, avec des prix lus le 03/12/2026 (Meermin et Weston 180 : relevé fin novembre ; étoile : revendeur).",
+   "note": "Trois paires, c'est un raisonnement, pas une étude : aucune source ne teste ce chiffre. Les trois lignes du tableau sont des exemples pour situer les budgets, avec des prix lus le 03/12/2026 (Meermin et Weston 180 : relevé fin novembre ; Timberland : prix de la marque lu dans un moteur de recherche ; étoile : revendeur).",
    "tableau": {
     "cols": [
      "Les trois, neuves",
@@ -39,12 +39,12 @@
     ],
     "rows": [
      [
-      "Environ 600 €",
-      "Dr. Martens 1460 (200 €) · Meermin penny (220 €) · Kleman Padror (180 €*)"
+      "Environ 630 €",
+      "Timberland Premium 6-Inch (230 €) · Meermin penny (220 €) · Kleman Padror (180 €*)"
      ],
      [
-      "Environ 1 390 €",
-      "Red Wing Iron Ranger (419 €) · Paraboot Reims (485 €) · Paraboot Michael (485 €)"
+      "Environ 1 420 €",
+      "Diemme Cornaro (449 €) · Paraboot Reims (485 €) · Paraboot Michael (485 €)"
      ],
      [
       "Environ 2 250 €",
@@ -62,7 +62,7 @@
       "Le derby à semelle de cuir"
      ],
      "bonne": 1,
-     "ok": "C'est son rôle : semelle de gomme et montage cousu.",
+     "ok": "C'est son rôle : semelle de gomme crantée et tige faite pour l'eau.",
      "ko": "Non : une semelle de cuir boit l'eau et accroche mal sous la pluie. C'est la boots qui prend le mauvais temps."
     }
    ]
@@ -76,7 +76,7 @@
    },
    "paras": [
     "Le montage, c'est la façon dont la semelle tient au reste de la chaussure. C'est lui qui décide du prix, de la durée de vie et de la tenue sous la pluie. Sur une fiche produit, c'est le premier mot à chercher.",
-    "Collé : la semelle est collée, sans couture. C'est léger et pas cher, mais ça ne se recoud pas. Blake : une seule couture traverse la semelle jusqu'à l'intérieur. La paire est souple et fine, un peu moins étanche, et se ressemelle une ou deux fois, parfois quatre ou cinq.",
+    "Collé : la semelle est collée, sans couture. C'est léger et pas cher, mais ça ne se recoud pas. Injecté : la semelle est moulée directement sous la tige, sans couture non plus. C'est le procédé de la Timberland jaune. Blake : une seule couture traverse la semelle jusqu'à l'intérieur. La paire est souple et fine, un peu moins étanche, et se ressemelle une ou deux fois, parfois quatre ou cinq.",
     "Goodyear : une bande de cuir, la trépointe, fait le tour de la chaussure. Le dessus de la chaussure, qu'on appelle la tige, est cousu à cette bande, la semelle aussi. Deux coutures, donc on change la semelle sans toucher au reste. Norvégien : même idée, mais la trépointe est dehors et les deux coutures se voient. C'est le montage des chaussures de montagne, et celui de Paraboot.",
     "Le cuir ensuite. Pleine fleur : la surface de la peau est intacte, elle se patine avec le temps. Fleur corrigée : la surface a été poncée pour cacher les défauts, puis teinte et gaufrée. « Cuir véritable » ne désigne aucune qualité précise. Le daim est le dessous de la peau, le nubuck est le dessus poncé.",
     "La semelle enfin. En cuir, elle est fine et habillée, mais elle boit l'eau et accroche mal sous une vraie pluie. En gomme fine, elle est étanche et accroche mieux sur sol mouillé. Crantée, type commando, elle est faite pour le mauvais temps."
@@ -91,6 +91,10 @@
      [
       "Collé",
       "Léger, pas cher, ne se recoud pas"
+     ],
+     [
+      "Injecté",
+      "Semelle moulée sous la tige, sans couture : Timberland"
      ],
      [
       "Blake",
@@ -133,91 +137,93 @@
   },
   {
    "titre": "Work boot",
-   "accroche": "Une botte faite pour travailler, devenue la paire d'hiver qui dure : bout renforcé, trépointe visible, semelle cousue.",
+   "accroche": "Deux bottes américaines nées pour l'eau et la boue, devenues des paires de ville : la jaune de Timberland et le duck boot.",
    "chiffre": {
-    "v": "1905",
-    "t": "Charles Beckman fonde Red Wing dans la ville du même nom, au Minnesota. Les modèles cités ici sont faits aux États-Unis."
+    "v": "1973",
+    "t": "La botte Timberland sort cette année-là, dans le New Hampshire. Sa semelle est moulée par injection et soudée au cuir, sans couture."
    },
    "paras": [
-    "Une work boot, c'est une botte à lacets qui couvre la cheville, pensée au départ pour le travail. Deux silhouettes à reconnaître. Le bout renforcé : c'est l'Iron Ranger de Red Wing, avec son double bout, que la marque dit faite pour les mineurs de fer dans les années 1930. Le bout mocassin, cette pièce cousue en U sur le dessus : c'est la Classic Moc, au catalogue depuis les années 1950, sur une épaisse semelle de crêpe.",
-    "Chez Red Wing, ces modèles sont cousus Goodyear : la trépointe se voit, et la semelle se remplace. Les cuirs ont des noms à connaître, parce que la référence change avec eux. 8111, c'est l'Iron Ranger en cuir Amber Harness. 875, la Classic Moc en Oro Legacy. 8849, la même en noir.",
-    "Les cousines viennent d'Angleterre et des États-Unis. La Dr. Martens 1460 sort le 1er avril 1960, avec ses 8 œillets, et chausse d'abord des postiers, des policiers et des ouvriers. La Timberland jaune date de 1973. Son nubuck s'appelle « Wheat », blé, et elle est fabriquée par injection : la semelle est moulée, pas cousue.",
-    "Le piège, c'est la taille. Un revendeur français l'écrit : Red Wing chausse grand, prends une taille de moins. Dr. Martens prévient de son côté que la 1460 peut sembler raide au début, et qu'elle se fait au pied avec le port."
+    "Dans ce registre, la botte ne vient pas de l'atelier mais du dehors : le travail en plein air, la chasse, la forêt. On la reconnaît à sa semelle de gomme crantée et à sa tige faite pour l'eau. Deux familles à connaître : la botte en nubuck, dont Timberland a fixé le modèle, et le duck boot, avec son bas en caoutchouc.",
+    "La Timberland jaune s'appelle Premium 6-Inch : six pouces, environ 15 cm, c'est la hauteur de la tige. Dans les années 1960, l'entreprise, qui s'appelle encore Abington, se met à mouler ses semelles par injection : la semelle est soudée à la tige sans couture, pour une botte de travail imperméable. Elle s'installe dans le New Hampshire en 1969. La botte Timberland sort en 1973, et l'entreprise prend son nom en 1978. Dans les années 1980 et 1990, le rap new-yorkais l'adopte : elle passe du travail en plein air à la rue.",
+    "Son cuir est un nubuck imprégné de silicone, dans une couleur appelée « Wheat », blé. La marque annonce des coutures étanchées, 400 g d'isolant PrimaLoft, un col rembourré et une semelle crantée. Cette semelle est moulée, pas cousue : la botte ne se recoud pas comme un Goodyear. Et elle chausse grand : Timberland conseille une demi-pointure en dessous.",
+    "Le duck boot naît dans le Maine. En 1912, Leon Leonwood Bean vend ses 100 premières « Maine Hunting Shoe », des chaussures de chasse : un bas en caoutchouc, cousu à une tige en cuir. La marque raconte que 90 paires reviennent, le bas s'étant détaché du haut, qu'il rembourse tout le monde, puis corrige le modèle. C'est aujourd'hui la Bean Boot, toujours faite dans le Maine, à Brunswick et Lewiston.",
+    "Les marques d'aujourd'hui reprennent le nom plus que la recette. Les Duck Boots de Flower Instincts n'ont pas de bas en caoutchouc : c'est une boot au bout en cuir grainé, enveloppée d'un nylon imperméable qu'un cordon resserre en haut, sur une semelle crantée. Elles sont fabriquées à la main au Portugal, et sont sorties pour la première fois en octobre 2026."
    ],
+   "note": "La boutique de Timberland refuse la connexion depuis le Japon : ce qui vient de la marque est lu dans un moteur de recherche. Les 230 € sont ceux de ses pages France (coloris marron) et Luxembourg (jaune) ; Foot Locker Irlande affiche 229,99 €*. D'après un article de la marque, la botte de 1973 était une 8 pouces, et la 6 pouces date de 1976 : à vérifier avant de le dire. Pour le duck boot, L.L.Bean écrit 1912, Wikipédia 1911.",
    "liste": [
     {
-     "titre": "Dr. Martens 1460 Smooth · 200 €",
-     "texte": "8 œillets, cuir lisse, trépointe Goodyear à surpiqûre jaune, semelle AirWair. La version Made in England, cuir Quilon, réf. 12308001 : 270 €."
+     "titre": "Timberland Premium 6-Inch jaune · 230 €",
+     "texte": "Réf. TB110061713, l'ancienne 10061. Nubuck « Wheat », coutures étanchées, 400 g d'isolant PrimaLoft, col rembourré, semelle crantée moulée. Chausse grand : une demi-pointure en dessous, dit la marque."
     },
     {
-     "titre": "Red Wing Classic Moc 875 · 379 €",
-     "texte": "Cuir Oro Legacy, bout mocassin, cousu Goodyear, semelle de crêpe, faite aux États-Unis. En noir, c'est la 8849, au même prix."
+     "titre": "L.L.Bean Bean Boot 8 pouces · 205 €",
+     "texte": "Bas en caoutchouc, tige en cuir pleine fleur, triple couture, semelle à motif de chaîne, faite à Brunswick, dans le Maine. Prix du site international de L.L.Bean pour la France, droits et taxes compris. La marque conseille une pointure entière en dessous."
     },
     {
-     "titre": "Red Wing Blacksmith 3345 · 409 €",
-     "texte": "Cuir Black Prairie, cousu Goodyear, semelle Mini Vibram, faite aux États-Unis."
-    },
-    {
-     "titre": "Red Wing Iron Ranger 8111 · 419 €",
-     "texte": "Cuir Amber Harness, double bout, cousu Goodyear, semelle Mini Vibram, faite aux États-Unis. Les 8085 et 8084 sont au même prix. Vue à 379 €* chez un revendeur le 30/11."
+     "titre": "Flower Instincts Duck Boots · 240 €",
+     "texte": "En précommande depuis le 12 novembre, expédiées fin janvier ; prix barré : 280 €. Tige en nylon à cordon, bout en cuir grainé italien, semelle crantée en caoutchouc, faites à la main au Portugal. Prix lu sur le coloris Black Knight ; les deux autres s'appellent Khaki Flames et Jupiter Sage. Du 36 au 47, taille normale."
     },
     {
      "titre": "Détail, si tu veux",
-     "texte": "Au-dessus de 450 €, je n'ai lu aucun prix aujourd'hui : les boutiques de Tricker's, d'Alden et de Wolverine ne répondaient pas. Le prix de la Timberland n'est pas relevé non plus. La Blundstone 500, à 199 €, est une bottine à élastiques, sans lacets : pas une work boot au sens strict."
+     "texte": "L'autre registre, celui des bottes d'atelier cousues Goodyear, pour situer : Dr. Martens 1460 à 200 €, Red Wing Classic Moc 875 à 379 €, Red Wing Iron Ranger 8111 à 419 €. La Bean Boot se répare : L.L.Bean dit ressemeler ses bottes depuis plus de cent ans. À Tokyo, elle coûte plus cher qu'en France : 39 600 ¥ en 6 pouces, 41 800 ¥ en 8 pouces, soit environ 226 € et 239 €, et la boutique japonaise ne prend plus de paires à ressemeler depuis le 31 août 2026."
     }
    ],
    "photo": {
-    "src": "boots-rwfactory.jpg",
-    "cap": "La réplique géante d'une Red Wing dans la boutique de la marque, à Red Wing, Minnesota : bout mocassin cousu en U, trépointe visible. Ce n'est pas une vraie paire. Photo : Axiom71, CC BY 3.0"
+    "src": "boots-tb.jpg",
+    "cap": "Une paire de Timberland 6-Inch couleur blé, posée sur sa boîte : col rembourré sombre, œillets en métal, semelle crantée. Photo : Dough4872, domaine public"
    },
-   "citation": "Bout renforcé ou bout mocassin : deux silhouettes, un même montage cousu.",
+   "citation": "Timberland moule sa semelle, L.L.Bean coud un bas en caoutchouc : deux façons de garder le pied au sec.",
    "quiz": [
     {
-     "q": "Chez Red Wing, « 875 » désigne…",
+     "q": "À l'origine, qu'est-ce qui fait un duck boot ?",
      "options": [
-      "L'Iron Ranger en cuir Amber Harness",
-      "La Classic Moc en cuir Oro Legacy",
-      "La Blacksmith noire"
+      "Une tige en nylon et un cordon",
+      "Un bas en caoutchouc cousu à une tige en cuir",
+      "Une semelle cousue Goodyear"
      ],
      "bonne": 1,
-     "ok": "875 = Classic Moc, bout mocassin, cuir Oro Legacy. L'Iron Ranger Amber Harness, c'est la 8111.",
-     "ko": "Non. 875 = la Classic Moc en Oro Legacy. 8111 = l'Iron Ranger en Amber Harness. 3345 = la Blacksmith noire."
+     "ok": "C'est la Maine Hunting Shoe de L.L.Bean, en 1912 : caoutchouc en bas, cuir en haut.",
+     "ko": "Non. Le duck boot d'origine, celui de L.L.Bean, a un bas en caoutchouc cousu à une tige en cuir. Le nylon à cordon, c'est la version de Flower Instincts."
     }
    ]
   },
   {
    "titre": "Hiking",
-   "accroche": "La chaussure de montagne en cuir portée en ville : même rôle que la work boot, avec une semelle crantée et des crochets.",
+   "accroche": "La chaussure de montagne en cuir portée en ville : une semelle crantée, et deux adresses à connaître, Diemme en Italie et Paraboot en France.",
    "chiffre": {
     "v": "1937",
     "t": "Vitale Bramani met au point la Carrarmato, première semelle crantée en caoutchouc. Elle remplace les clous des alpinistes. Sa marque : Vibram."
    },
    "paras": [
     "Une hiking boot classique se lit d'abord par en dessous : une semelle de gomme épaisse, crantée. Avant 1937, les alpinistes marchaient sur des semelles à clous. L'Italien Vitale Bramani les remplace par des crampons de caoutchouc et fonde Vibram. Quand tu lis ce nom sous une chaussure, il vient de là.",
-    "Au-dessus, deux montages reviennent. Le norvégien, avec ses coutures visibles dehors : c'est celui de la Paraboot Avoriaz, que la marque dit conçue à l'origine pour l'approche en montagne, puis repensée pour la ville. Le stitchdown : le bas de la tige est retourné vers l'extérieur et cousu à plat sur la semelle. C'est celui de la Danner Mountain Light.",
-    "Danner naît en 1932 et travaille à Portland, dans l'Oregon, depuis 1936. En 1979, la marque sort la Danner Light, que la presse spécialisée présente comme une pionnière du Gore-Tex dans la chaussure. La Mountain Light date de la même année. Elle est toujours faite à Portland, en cuir pleine fleur, sur une semelle Vibram, avec des lacets qui descendent jusqu'au bout du pied.",
-    "Work boot ou hiking boot ? Dans ta rotation, elles font le même travail : la pluie, le froid, le week-end. La différence est une affaire d'allure, donc d'avis : la work boot est plus massive au bout, la hiking boot se reconnaît à ses crochets et à sa semelle. Une seule des deux suffit."
+    "Diemme fabrique toutes ses paires dans sa fabrique familiale d'Onè di Fonte, en Vénétie, dans le nord-est de l'Italie. La marque se réclame des chaussures de marche et de travail faites depuis des siècles dans sa région, celle des Dolomites. Deux modèles à retenir. La Roccia Vet, tige haute : la chaussure de marche italienne classique, avec une semelle allégée. « Roccia » veut dire rocher. La Cornaro, plus basse, que la marque range dans ses « low boots » : entrée dans la collection à l'automne-hiver 2022, pensée pour la marche facile et la ville.",
+    "La Paraboot Avoriaz, elle, est cousue norvégien, coutures visibles dehors. La marque la dit conçue à l'origine pour l'approche en montagne, puis repensée pour la ville. C'est la seule des deux dont le montage est écrit noir sur blanc : la fiche de la Cornaro donne le cuir, la doublure et la semelle, pas la façon dont cette semelle tient.",
+    "Timberland, duck boot ou hiking boot ? Dans ta rotation, elles font le même travail : la pluie, le froid, le week-end. Ce qui change, c'est l'allure, donc une affaire d'avis, et le prix : 230 € pour la Timberland, de 449 à 540 € pour une Diemme ou une Avoriaz. Une seule suffit."
    ],
    "liste": [
     {
-     "titre": "Fracap M120 Bold · 350 €",
-     "texte": "Veau noir, doublure cuir, semelle Vibram Commando, faite à la main en Italie. Le montage n'est pas indiqué sur la fiche."
+     "titre": "Diemme Cornaro · 449 €",
+     "texte": "En daim ciré traité contre l'eau : noir, Bison, Dark Fallow ou Deep Forest. Doublure en cuir nappa, semelle de gomme crantée légère, un second jeu de lacets, faite à Onè di Fonte. 459 € en cuir noir, 479 € en version Gomma."
+    },
+    {
+     "titre": "Diemme Roccia Vet · 449 €",
+     "texte": "Le même prix en daim. Tige haute, doublure rembourrée qui tient la cheville, semelle allégée. 479 € en cuir pleine fleur, 495 à 499 € en version Gomma."
     },
     {
      "titre": "Paraboot Avoriaz · 540 €",
      "texte": "Cuir lisse noir, cousu norvégien, doublée cuir, semelle de gomme, faite en France. 525 €* chez un revendeur."
     },
     {
-     "titre": "Danner Mountain Light Cascade Clovis · 470 $",
-     "texte": "Réf. 31528. Cuir pleine fleur, stitchdown, semelle Vibram 148 Kletterlift, faite à Portland. C'est le prix du site américain : pas de prix en euros relevé. Danner conseille une demi-pointure en dessous."
+     "titre": "Fracap M120 Bold · 350 €",
+     "texte": "Veau noir, doublure cuir, semelle Vibram Commando, faite à la main en Italie. Le montage n'est pas indiqué sur la fiche."
     },
     {
-     "titre": "Grenson Brady · 345 £",
-     "texte": "Cousu Goodyear, semelle de caoutchouc. Prix du site britannique, en livres."
+     "titre": "Danner Mountain Light Cascade Clovis · 470 $",
+     "texte": "Réf. 31528. Cuir pleine fleur, semelle Vibram 148 Kletterlift, faite à Portland. Montage stitchdown : le bas de la tige est retourné vers l'extérieur et cousu à plat sur la semelle. C'est le prix du site américain : pas de prix en euros relevé. Danner conseille une demi-pointure en dessous."
     },
     {
      "titre": "Détail, si tu veux",
-     "texte": "Sous 250 €, je n'ai lu aucun prix fiable aujourd'hui : la Meindl Island apparaît entre 239 et 279 € dans des résultats de recherche, à confirmer. La date de la Mountain Light et le « premier Gore-Tex » viennent de la marque et du site Heddels, pas d'un tiers indépendant."
+     "texte": "Diemme se trouve soldée chez les revendeurs : Cornaro vue entre 299 et 331 €* sur Italist, Roccia Vet à 328 €* chez Care of Carl. Ce sont des résultats de recherche, à vérifier le jour où tu les cites. L'année de création de Diemme, 1992, et ses fondateurs, les frères Dennis et Maico Signor, viennent d'un revendeur, pas du site de la marque. Grenson Brady, cousu Goodyear : 345 £ sur le site britannique."
     }
    ],
    "photo": {
@@ -227,15 +233,15 @@
    "citation": "Retourne-la : la semelle crantée raconte toute l'histoire.",
    "quiz": [
     {
-     "q": "Vibram, à l'origine, c'est…",
+     "q": "Chez Diemme, laquelle est la plus basse des deux ?",
      "options": [
-      "Une membrane imperméable",
-      "La première semelle crantée en caoutchouc, en 1937",
-      "Un cuir gras américain"
+      "La Roccia Vet",
+      "La Cornaro",
+      "L'Avoriaz"
      ],
      "bonne": 1,
-     "ok": "La Carrarmato de Vitale Bramani, 1937 : des crampons de caoutchouc à la place des clous.",
-     "ko": "Non. Vibram vient de Vitale Bramani, qui met au point en 1937 la semelle crantée en caoutchouc, la Carrarmato."
+     "ok": "La Cornaro : une « low boot », dans la collection depuis l'automne-hiver 2022. La Roccia Vet est la tige haute.",
+     "ko": "Non. La Cornaro est la « low boot » de Diemme, la Roccia Vet sa tige haute. L'Avoriaz est une Paraboot."
     }
    ]
   },
@@ -398,11 +404,11 @@
     "t": "du prix neuf : un Paraboot Michael se demande autour de 200 € sur Vinted, contre 485 € en boutique (relevé du 30/11/2026)."
    },
    "paras": [
-    "L'occasion change le calcul. Sur Vinted, fin novembre, les prix demandés tournaient en médiane autour de 180 € pour une Paraboot, 225 € pour une Red Wing Iron Ranger, 245 € pour un Weston 180, 129 € pour une Meermin. Ce sont des prix demandés, pas des prix de vente.",
+    "L'occasion change le calcul. Sur Vinted, fin novembre, les prix demandés tournaient en médiane autour de 180 € pour une Paraboot, 245 € pour un Weston 180, 129 € pour une Meermin. Ce sont des prix demandés, pas des prix de vente.",
     "Une paire cousue se répare, et c'est là que tout se joue. Un ressemelage coûte 210 à 230 € chez Crockett & Jones. Sur une annonce, regarde donc la semelle avant le reste : si elle est à refaire, ajoute ce prix.",
     "À Tokyo, regarde Regal. Le penny loafer 2177 et le derby 2504, cousus Goodyear et faits au Japon, sont à 37 400 ¥ et 39 600 ¥, soit environ 214 € et 226 €. Haruta vend son mocassin 906 autour de 10 650 ¥, environ 61 €. Les maisons européennes, elles, sont plus chères là-bas : le Weston 180 est à 165 000 ¥, environ 942 €, contre 820 € en France."
    ],
-   "note": "Médianes Vinted : page 1 du catalogue, filtrée sur le mot du titre, relevé du 30/11/2026. Elles mélangent tous les modèles d'une marque.",
+   "note": "Médianes Vinted : page 1 du catalogue, filtrée sur le mot du titre, relevé du 30/11/2026. Elles mélangent tous les modèles d'une marque. Pas de relevé Vinted pour Timberland ni pour Diemme.",
    "tableau": {
     "cols": [
      "Modèle",
@@ -412,10 +418,6 @@
      [
       "Paraboot Michael",
       "485 € → 200 €"
-     ],
-     [
-      "Red Wing Iron Ranger",
-      "419 € → 225 €"
      ],
      [
       "J.M. Weston 180",
@@ -466,7 +468,7 @@
    "liste": [
     {
      "titre": "1. Le dessous",
-     "texte": "Retourne la chaussure. Une couture qui fait le tour de la semelle : cousu. Une jonction lisse, sans fil : collé."
+     "texte": "Retourne la chaussure. Une couture qui fait le tour de la semelle : cousu. Une jonction lisse, sans fil : collé ou moulé."
     },
     {
      "titre": "2. Le bord",
@@ -515,24 +517,24 @@
     {
      "q": "Laquelle n'est PAS cousue ?",
      "options": [
-      "Red Wing Iron Ranger",
+      "Paraboot Avoriaz",
       "Timberland jaune",
       "J.M. Weston Golf"
      ],
      "bonne": 1,
      "ok": "La Timberland est fabriquée par injection : sa semelle est moulée, pas cousue.",
-     "ko": "L'Iron Ranger et le Golf sont cousus Goodyear. La Timberland jaune est fabriquée par injection."
+     "ko": "L'Avoriaz est cousue norvégien, le Golf est cousu Goodyear. La Timberland jaune est fabriquée par injection."
     },
     {
-     "q": "Tu as environ 600 € pour les trois paires neuves. Quelle ligne tient dans le budget ?",
+     "q": "Tu as environ 630 € pour les trois paires neuves. Quelle ligne tient dans le budget ?",
      "options": [
-      "Iron Ranger, Reims, Michael",
-      "Dr. Martens 1460, Meermin penny, Kleman Padror",
+      "Diemme Cornaro, Reims, Michael",
+      "Timberland jaune, Meermin penny, Kleman Padror",
       "Avoriaz, Weston 180, Weston Golf"
      ],
      "bonne": 1,
-     "ok": "200 € + 220 € + 180 € = 600 €.",
-     "ko": "Refais l'addition : 1460 à 200 €, Meermin à 220 €, Padror à 180 €, soit 600 €. Les deux autres lignes dépassent 1 300 €."
+     "ok": "230 € + 220 € + 180 € = 630 €.",
+     "ko": "Refais l'addition : Timberland à 230 €, Meermin à 220 €, Padror à 180 €, soit 630 €. Les deux autres lignes dépassent 1 400 €."
     }
    ]
   }

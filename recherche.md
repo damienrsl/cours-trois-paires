@@ -1,7 +1,8 @@
 # Recherche : « Boots, mocassin, derby » (cours court, 03/12/2026)
 
-Ce cours de 20 minutes s'appuie sur quatre recherches :
-- Partie A (ci-dessous) : work boots et hiking boots, prix lus le 03/12/2026.
+Ce cours de 25 minutes s'appuie sur cinq recherches :
+- Partie C (ci-dessous, ajoutée le 03/12/2026) : boots du registre outdoor de ville, Timberland, duck boot, Diemme. C'est elle qui nourrit les chapitres « Work boot » et « Hiking ».
+- Partie A (ci-dessous) : bottes d'atelier et hiking boots, prix lus le 03/12/2026.
 - Partie B (ci-dessous) : derbies, références de mocassins, prix au Japon, lus le 03/12/2026.
 - Montages, cuirs, semelles, ressemelage, médianes Vinted du 30/11/2026 : https://github.com/damienrsl/cours-chaussures-classiques/blob/main/recherche.md
 - Histoire du mocassin et prix par palier (29-30/11/2026) : https://github.com/damienrsl/cours-mocassins-2/blob/main/recherche.md
@@ -13,9 +14,66 @@ Lecture des prix : sans mention, lu le 03/12/2026 sur le site de la marque ; ét
 - Stitchdown (« le bas de la tige est retourné vers l'extérieur et cousu à plat sur la semelle ») : définition d'usage, non tirée d'une page lue pour ce cours.
 - Paraboot Michael, « deux œillets et un plateau cousu » : visible sur les photos du produit, absent du texte officiel lu (qui dit « rounded toe », « Norwegian welt »).
 - Tricker's Bourton, « derby à bout fleuri » : description d'usage ; seul le prix du revendeur a été lu.
-- Calculs : 200 + 220 + 180 = 600 € ; 419 + 485 + 485 = 1 389 € ; 540 + 820 + 890 = 2 250 € ; 200 / 485 = 41 %. Yens convertis au cours BCE du 02/12/2026 (175,17 ¥ pour 1 €).
+- Calculs : 230 + 220 + 180 = 630 € ; 449 + 485 + 485 = 1 419 € ; 540 + 820 + 890 = 2 250 € ; 200 / 485 = 41 % ; 39 600 ¥ = 226 € et 41 800 ¥ = 239 €. Yens convertis au cours BCE du 02/12/2026 (175,17 ¥ pour 1 €).
 - Quiz « Paraboot à 200 € sur Vinted » : ressemelage compté de 150 à 230 € (150 à 220 € dans le cours mocassins, 210 à 230 € chez Crockett & Jones).
-- Non relevés : prix Timberland, prix en euros de Danner, work boots au-dessus de 450 €, hiking boots sous 250 €.
+- Non relevés : prix en euros de Danner, hiking boots sous 250 €, médianes Vinted de Timberland et de Diemme. Le prix Timberland vient de l'index d'un moteur de recherche, pas de la page (accès refusé).
+- « Six pouces, c'est la hauteur de la tige » et « la botte ne se recoud pas comme un Goodyear » : explications d'usage, non tirées d'une page lue pour ce cours.
+
+---
+
+# PARTIE C : BOOTS, REGISTRE OUTDOOR DE VILLE (ajout du 03/12/2026)
+
+Les chapitres « Work boot » et « Hiking » ont été recentrés le 03/12/2026 sur Timberland, le duck boot, Diemme et la Paraboot Avoriaz. Les bottes d'atelier (Red Wing, Dr. Martens) restent en « Détail », avec les prix de la partie A.
+
+Méthode : pages ouvertes le 03/12/2026 dans un navigateur sans fenêtre, prix affichés pour la France. « Page » = lu sur la page elle-même. « Index » = lu dans le résumé d'un moteur de recherche, la page n'ayant pas pu être ouverte (Timberland refuse la connexion).
+
+| Modèle | Prix | Où | Lu comment |
+|---|---|---|---|
+| Timberland Premium 6-Inch jaune, TB110061713 (ancienne 10061) | 230 € | timberland.com : page France du coloris marron TB110001214, page Luxembourg du jaune | Index |
+| idem | 229,99 €* | Foot Locker Irlande | Index |
+| idem | 205 €* | END. | Index |
+| L.L.Bean Men's Bean Boots 8" | 205 € | global.llbean.com, France, droits et taxes compris | Page |
+| idem | 150 $ | global.llbean.com | Index |
+| L.L.Bean Bean Boots 6" et 8", Japon | 39 600 ¥ et 41 800 ¥ | llbean.co.jp | Page |
+| Flower Instincts Duck Boots, Black Knight | 240 € en précommande, 280 € barré | flowerinstincts.com | Page |
+| Diemme Cornaro daim (Black, Bison, Dark Fallow, Deep Forest) | 449 € | diemme.com | Page |
+| Diemme Cornaro Black Leather | 459 € | diemme.com | Page |
+| Diemme Cornaro Gomma, Cornaro Gala | 479 € | diemme.com | Page |
+| Diemme Cornaro Sentiero | 475 € | diemme.com | Page |
+| Diemme Roccia Vet daim (Black, Dark Fallow, Bison, Deep Forest) | 449 € | diemme.com | Page |
+| Diemme Roccia Vet Full Grain, Black Nappa | 479 € | diemme.com | Page |
+| Diemme Roccia Vet Gomma | 495 à 499 € | diemme.com | Page |
+| Diemme Cornaro | 299 à 331 €* (prix d'origine 492 à 549 €) | Italist | Index, non vérifié |
+| Diemme Roccia Vet Original Black Calf | 328 €* (prix d'origine 410 €) | Care of Carl | Index, non vérifié |
+
+## Faits
+
+1. Timberland, histoire. En 1969, Abington s'installe à Newmarket (New Hampshire) et se concentre sur des bottes imperméables fabriquées par injection ; « The Timberland boot was introduced in 1973 » ; la société prend le nom de Timberland en 1978 ; les rappeurs new-yorkais adoptent la botte dans les années 1980 et 1990. Source : Wikipédia, Timberland (company), lue le 03/12/2026.
+2. Timberland, procédé. La marque écrit que l'injection « seamlessly bonded the soles with the uppers », parle de « silicone-infused nubuck leathers », et décrit « sealed seams, four-row stitching and injection-moulded soles permanently bonded to the top of the boot » (blog et salle de presse, index). Heddels : procédé sans couture, et une botte qui ne survit pas à sa semelle (index). ⚠ Dates qui divergent : Heddels et Mr Porter datent l'injection de 1965 ; d'après le blog de la marque, la botte de 1973 est une 8 pouces et la 6 pouces suit en 1976 (index, à vérifier sur la page).
+3. Timberland, fiche. « Waterproof seam-sealed construction », 400 g d'isolant PrimaLoft, col rembourré, semelle crantée, et « runs large », avec le conseil de prendre une demi-pointure en dessous (timberland.com, index).
+4. L.L.Bean. 1912 : 100 premières paires de Maine Hunting Shoe, dont 90 retournées et remboursées (récit de la marque, index). Wikipédia (Bean boots) : créées en 1911, « duck boots », semelle de caoutchouc et tige de cuir. Fabrication dans les ateliers de la marque à Brunswick et Lewiston, Maine, triple couture (llbean.co.jp, page). Fiche du 8 pouces : « handcrafted by experts in Brunswick, Maine », « triple-needle stitching », « steel shank », « chain-tread outsole », « order a full size down » (global.llbean.com, page). Ressemelage : « resoling… for over 100 years » (index) ; au Japon, fin du service, dernière réception le 31/08/2026 (llbean.co.jp, page).
+5. Flower Instincts. Duck Boots : « une boot en cuir grainé italien, enveloppée de nylon imperméable, sur une semelle crantée », tige en nylon à cordon de serrage, fabriquée à la main au Portugal, pointures 36 à 47, précommandes ouvertes le 12 novembre, expédition fin janvier, première sortie à la ComplexCon de Los Angeles en octobre 2026 (fiche Black Knight, page). Les coloris Khaki Flames et Jupiter Sage existent ; leur prix n'a pas été lu. Marque fondée en 2021, atelier à Felgueiras (page « Notre histoire »).
+6. Diemme. « We make all Diemme products under one roof at our family factory in Onè di Fonte, Veneto » (page About). Cornaro : « inspired by traditional low-top hiking boots », entrée dans la collection automne-hiver 2022, « weatherproof, wax-treated suede », « lightweight lugged rubber sole », doublure nappa, semelle « Diemme Desert », second jeu de lacets ; le montage n'est pas indiqué (fiche Cornaro Black Suede, page). Roccia Vet : « modelled on classic Italian hiking boots updated with a lightweight sole », « Roccia means rock » (page de la collection). L'année 1992 et les frères Dennis et Maico Signor viennent de la fiche d'un revendeur (index), pas du site de la marque.
+
+## Liens
+
+- https://en.wikipedia.org/wiki/Timberland_(company)
+- https://www.timberland.com/en-gb/blog/inspiration/the-original-yellow-boot
+- https://www.timberland.com/fr-fr/p/homme-10029/6-inch-boot-impermeable-timberland-premium-pour-homme-en-marron-TB110001214
+- https://www.timberland.com/en-us/p/men/footwear-10039/mens-timberland-premium-6-inch-waterproof-boot-TB010061713
+- https://www.heddels.com/?p=138177
+- https://global.llbean.com/llb/shop/129628.html
+- https://www.llbean.co.jp/pages/beanboots.html
+- https://www.llbean.co.jp/mens/shoes/beanboots/g/P129628.html
+- https://en.wikipedia.org/wiki/Bean_boots
+- https://www.flowerinstincts.com/fr/products/booted-duck-black-knight
+- https://www.flowerinstincts.com/pages/our-story
+- https://diemme.com/collections/cornaro-men
+- https://diemme.com/collections/roccia-vet-men
+- https://diemme.com/products/cornaro-black-suede-m-2
+- https://diemme.com/pages/about
+- https://careofcarl.com/en/diemme-roccia-vet-original-boot-black-calf
+- https://www.italist.com/gb/men/shoes/boots/cornaro-boot/15647853/15815508/diemme
 
 ---
 
