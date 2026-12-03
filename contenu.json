@@ -1,0 +1,540 @@
+{
+ "titre": "Boots, mocassin, derby",
+ "meta": "Cours · Chaussures classiques · 20 min",
+ "chapo": "Ce qu'il faut savoir sur chacune des trois paires, comment juger une chaussure en quatre points, et les références précises à citer, avec leurs prix relevés le 3 décembre 2026.",
+ "img": "img/",
+ "photo_une": {
+  "src": "derby-daim.jpg",
+  "cap": "Une paire de derbies en daim brun foncé, sur embauchoirs. Photo : Nick-D, CC BY-SA 4.0"
+ },
+ "credits_titre": "Sources, liens et détail des relevés : <a href='https://github.com/damienrsl/cours-trois-paires/blob/main/recherche.md'>recherche.md</a>. Prix lus le 03/12/2026 sur les sites des marques ; une étoile signale un revendeur ; « relevé fin novembre » renvoie aux cours précédents. Tous les cours : <a href='https://damienrsl.github.io/cours-vetement/'>le hub</a>. Photos Wikimedia Commons :",
+ "credits": [
+  "Tricker's Robert derby shoes in brown suede, Nick-D, CC BY-SA 4.0",
+  "Leather Goodyear welt example, Best For My Feet, CC BY-SA 4.0",
+  "Red Wing Shoe Boot Factory 32, Axiom71, CC BY 3.0",
+  "Hiking Boots (51079648778), ajay_suresh, CC BY 2.0",
+  "Presidio Loafer, Robert Sheie, CC BY 2.0",
+  "Shoe-Blucher-Black with rubber sole, Wikipedia-ce, CC0",
+  "Laced Dr Martens Oxblood Made in England 1461 shoes, Nick-D, CC BY-SA 4.0",
+  "Loake Ledbury oxford shoes, Nick-D, CC BY-SA 4.0"
+ ],
+ "chapitres": [
+  {
+   "titre": "Essentiel",
+   "accroche": "Trois paires suffisent si chacune fait un travail différent : une pour le mauvais temps, une sans lacets, une qui passe partout.",
+   "chiffre": {
+    "v": "4",
+    "t": "choses à lire sur une paire avant la marque : le montage, le cuir, la semelle, et si elle se répare."
+   },
+   "paras": [
+    "La boots, c'est ta paire de pluie, de froid et de week-end. Work boot ou hiking boot : même rôle, deux allures. Le mocassin, c'est la paire sans lacets, celle des jours secs, et de l'hiver si sa semelle est en gomme. Le derby, c'est la paire à lacets qui va du jean au pantalon de costume.",
+    "Ce qui sépare une bonne paire d'une mauvaise tient en quatre points, les mêmes pour les trois. Le montage : comment la semelle tient. Le cuir : ce que sa surface a subi. La semelle : cuir ou gomme. La réparation : est-ce qu'un cordonnier peut la refaire. Le chapitre suivant les explique.",
+    "Côté prix, trois étages. Autour de 200 € : Dr. Martens, Meermin, Bexley, Kleman. Autour de 400 à 500 € : les paires faites aux États-Unis ou en France, Red Wing et Paraboot. Au-dessus de 700 € : les maisons de Limoges et de Northampton, J.M. Weston, Crockett & Jones, Tricker's."
+   ],
+   "note": "Trois paires, c'est un raisonnement, pas une étude : aucune source ne teste ce chiffre. Les trois lignes du tableau sont des exemples pour situer les budgets, avec des prix lus le 03/12/2026 (Meermin et Weston 180 : relevé fin novembre ; étoile : revendeur).",
+   "tableau": {
+    "cols": [
+     "Les trois, neuves",
+     "Boots · mocassin · derby"
+    ],
+    "rows": [
+     [
+      "Environ 600 €",
+      "Dr. Martens 1460 (200 €) · Meermin penny (220 €) · Kleman Padror (180 €*)"
+     ],
+     [
+      "Environ 1 390 €",
+      "Red Wing Iron Ranger (419 €) · Paraboot Reims (485 €) · Paraboot Michael (485 €)"
+     ],
+     [
+      "Environ 2 250 €",
+      "Paraboot Avoriaz (540 €) · J.M. Weston 180 (820 €) · J.M. Weston Golf (890 €)"
+     ]
+    ]
+   },
+   "citation": "Une paire par usage : le mauvais temps, sans lacets, partout.",
+   "quiz": [
+    {
+     "q": "Laquelle des trois paires prend la pluie et le froid ?",
+     "options": [
+      "Le mocassin à semelle de cuir",
+      "La boots",
+      "Le derby à semelle de cuir"
+     ],
+     "bonne": 1,
+     "ok": "C'est son rôle : semelle de gomme et montage cousu.",
+     "ko": "Non : une semelle de cuir boit l'eau et accroche mal sous la pluie. C'est la boots qui prend le mauvais temps."
+    }
+   ]
+  },
+  {
+   "titre": "Lire",
+   "accroche": "Avant les marques, quatre choses se lisent sur n'importe quelle paire : comment la semelle tient, quel cuir, quelle semelle, et si elle se répare.",
+   "chiffre": {
+    "v": "6 à 7",
+    "t": "ressemelages possibles sur un cousu Goodyear, d'après le blog spécialisé Shoegazing. Une semelle collée, elle, ne se recoud pas."
+   },
+   "paras": [
+    "Le montage, c'est la façon dont la semelle tient au reste de la chaussure. C'est lui qui décide du prix, de la durée de vie et de la tenue sous la pluie. Sur une fiche produit, c'est le premier mot à chercher.",
+    "Collé : la semelle est collée, sans couture. C'est léger et pas cher, mais ça ne se recoud pas. Blake : une seule couture traverse la semelle jusqu'à l'intérieur. La paire est souple et fine, un peu moins étanche, et se ressemelle une ou deux fois, parfois quatre ou cinq.",
+    "Goodyear : une bande de cuir, la trépointe, fait le tour de la chaussure. Le dessus de la chaussure, qu'on appelle la tige, est cousu à cette bande, la semelle aussi. Deux coutures, donc on change la semelle sans toucher au reste. Norvégien : même idée, mais la trépointe est dehors et les deux coutures se voient. C'est le montage des chaussures de montagne, et celui de Paraboot.",
+    "Le cuir ensuite. Pleine fleur : la surface de la peau est intacte, elle se patine avec le temps. Fleur corrigée : la surface a été poncée pour cacher les défauts, puis teinte et gaufrée. « Cuir véritable » ne désigne aucune qualité précise. Le daim est le dessous de la peau, le nubuck est le dessus poncé.",
+    "La semelle enfin. En cuir, elle est fine et habillée, mais elle boit l'eau et accroche mal sous une vraie pluie. En gomme fine, elle est étanche et accroche mieux sur sol mouillé. Crantée, type commando, elle est faite pour le mauvais temps."
+   ],
+   "note": "Les nombres de ressemelages viennent du blog Shoegazing : ce sont des ordres de grandeur, pas une garantie. Une semelle collée peut parfois être remplacée par le fabricant (Regal l'annonce au Japon), mais elle ne se recoud pas.",
+   "tableau": {
+    "cols": [
+     "Montage",
+     "Ce que ça change"
+    ],
+    "rows": [
+     [
+      "Collé",
+      "Léger, pas cher, ne se recoud pas"
+     ],
+     [
+      "Blake",
+      "Souple et fin, 1 à 5 ressemelages"
+     ],
+     [
+      "Goodyear",
+      "Deux coutures, jusqu'à 6 ou 7 ressemelages"
+     ],
+     [
+      "Norvégien",
+      "Coutures visibles dehors, montagne et Paraboot"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Détail, si tu veux",
+     "texte": "Le Goodyear porte le nom de Charles Goodyear fils : les brevets de la machine datent de 1862 et 1869. Le Blake date de 1856. Changer une semelle coûte 210 à 230 € chez Crockett & Jones (relevé du 30/11/2026). La gomme à picots Dainite dure très longtemps mais durcit et glisse sous 0 °C. La semelle crantée vient de Vibram : la Carrarmato, 1937."
+    }
+   ],
+   "citation": "Regarde d'abord comment la semelle tient. Le reste vient après.",
+   "quiz": [
+    {
+     "q": "Une paire annoncée « cousu Blake » : qu'est-ce que ça veut dire ?",
+     "options": [
+      "La semelle est seulement collée",
+      "Une seule couture traverse la semelle jusqu'à l'intérieur",
+      "Une trépointe et deux coutures"
+     ],
+     "bonne": 1,
+     "ok": "Une seule couture : la paire est souple et fine, un peu moins étanche qu'un Goodyear.",
+     "ko": "Non. Blake = une seule couture qui traverse la semelle jusqu'à l'intérieur. La trépointe et ses deux coutures, c'est le Goodyear."
+    }
+   ],
+   "photo": {
+    "src": "goodyear-welt.jpg",
+    "cap": "Une botte brune à semelle crème, vue de profil : la trépointe, cette bande de cuir cousue, court entre la tige et la semelle. Photo : Best For My Feet, CC BY-SA 4.0"
+   }
+  },
+  {
+   "titre": "Work boot",
+   "accroche": "Une botte faite pour travailler, devenue la paire d'hiver qui dure : bout renforcé, trépointe visible, semelle cousue.",
+   "chiffre": {
+    "v": "1905",
+    "t": "Charles Beckman fonde Red Wing dans la ville du même nom, au Minnesota. Les modèles cités ici sont faits aux États-Unis."
+   },
+   "paras": [
+    "Une work boot, c'est une botte à lacets qui couvre la cheville, pensée au départ pour le travail. Deux silhouettes à reconnaître. Le bout renforcé : c'est l'Iron Ranger de Red Wing, avec son double bout, que la marque dit faite pour les mineurs de fer dans les années 1930. Le bout mocassin, cette pièce cousue en U sur le dessus : c'est la Classic Moc, au catalogue depuis les années 1950, sur une épaisse semelle de crêpe.",
+    "Chez Red Wing, ces modèles sont cousus Goodyear : la trépointe se voit, et la semelle se remplace. Les cuirs ont des noms à connaître, parce que la référence change avec eux. 8111, c'est l'Iron Ranger en cuir Amber Harness. 875, la Classic Moc en Oro Legacy. 8849, la même en noir.",
+    "Les cousines viennent d'Angleterre et des États-Unis. La Dr. Martens 1460 sort le 1er avril 1960, avec ses 8 œillets, et chausse d'abord des postiers, des policiers et des ouvriers. La Timberland jaune date de 1973. Son nubuck s'appelle « Wheat », blé, et elle est fabriquée par injection : la semelle est moulée, pas cousue.",
+    "Le piège, c'est la taille. Un revendeur français l'écrit : Red Wing chausse grand, prends une taille de moins. Dr. Martens prévient de son côté que la 1460 peut sembler raide au début, et qu'elle se fait au pied avec le port."
+   ],
+   "liste": [
+    {
+     "titre": "Dr. Martens 1460 Smooth · 200 €",
+     "texte": "8 œillets, cuir lisse, trépointe Goodyear à surpiqûre jaune, semelle AirWair. La version Made in England, cuir Quilon, réf. 12308001 : 270 €."
+    },
+    {
+     "titre": "Red Wing Classic Moc 875 · 379 €",
+     "texte": "Cuir Oro Legacy, bout mocassin, cousu Goodyear, semelle de crêpe, faite aux États-Unis. En noir, c'est la 8849, au même prix."
+    },
+    {
+     "titre": "Red Wing Blacksmith 3345 · 409 €",
+     "texte": "Cuir Black Prairie, cousu Goodyear, semelle Mini Vibram, faite aux États-Unis."
+    },
+    {
+     "titre": "Red Wing Iron Ranger 8111 · 419 €",
+     "texte": "Cuir Amber Harness, double bout, cousu Goodyear, semelle Mini Vibram, faite aux États-Unis. Les 8085 et 8084 sont au même prix. Vue à 379 €* chez un revendeur le 30/11."
+    },
+    {
+     "titre": "Détail, si tu veux",
+     "texte": "Au-dessus de 450 €, je n'ai lu aucun prix aujourd'hui : les boutiques de Tricker's, d'Alden et de Wolverine ne répondaient pas. Le prix de la Timberland n'est pas relevé non plus. La Blundstone 500, à 199 €, est une bottine à élastiques, sans lacets : pas une work boot au sens strict."
+    }
+   ],
+   "photo": {
+    "src": "boots-rwfactory.jpg",
+    "cap": "La réplique géante d'une Red Wing dans la boutique de la marque, à Red Wing, Minnesota : bout mocassin cousu en U, trépointe visible. Ce n'est pas une vraie paire. Photo : Axiom71, CC BY 3.0"
+   },
+   "citation": "Bout renforcé ou bout mocassin : deux silhouettes, un même montage cousu.",
+   "quiz": [
+    {
+     "q": "Chez Red Wing, « 875 » désigne…",
+     "options": [
+      "L'Iron Ranger en cuir Amber Harness",
+      "La Classic Moc en cuir Oro Legacy",
+      "La Blacksmith noire"
+     ],
+     "bonne": 1,
+     "ok": "875 = Classic Moc, bout mocassin, cuir Oro Legacy. L'Iron Ranger Amber Harness, c'est la 8111.",
+     "ko": "Non. 875 = la Classic Moc en Oro Legacy. 8111 = l'Iron Ranger en Amber Harness. 3345 = la Blacksmith noire."
+    }
+   ]
+  },
+  {
+   "titre": "Hiking",
+   "accroche": "La chaussure de montagne en cuir portée en ville : même rôle que la work boot, avec une semelle crantée et des crochets.",
+   "chiffre": {
+    "v": "1937",
+    "t": "Vitale Bramani met au point la Carrarmato, première semelle crantée en caoutchouc. Elle remplace les clous des alpinistes. Sa marque : Vibram."
+   },
+   "paras": [
+    "Une hiking boot classique se lit d'abord par en dessous : une semelle de gomme épaisse, crantée. Avant 1937, les alpinistes marchaient sur des semelles à clous. L'Italien Vitale Bramani les remplace par des crampons de caoutchouc et fonde Vibram. Quand tu lis ce nom sous une chaussure, il vient de là.",
+    "Au-dessus, deux montages reviennent. Le norvégien, avec ses coutures visibles dehors : c'est celui de la Paraboot Avoriaz, que la marque dit conçue à l'origine pour l'approche en montagne, puis repensée pour la ville. Le stitchdown : le bas de la tige est retourné vers l'extérieur et cousu à plat sur la semelle. C'est celui de la Danner Mountain Light.",
+    "Danner naît en 1932 et travaille à Portland, dans l'Oregon, depuis 1936. En 1979, la marque sort la Danner Light, que la presse spécialisée présente comme une pionnière du Gore-Tex dans la chaussure. La Mountain Light date de la même année. Elle est toujours faite à Portland, en cuir pleine fleur, sur une semelle Vibram, avec des lacets qui descendent jusqu'au bout du pied.",
+    "Work boot ou hiking boot ? Dans ta rotation, elles font le même travail : la pluie, le froid, le week-end. La différence est une affaire d'allure, donc d'avis : la work boot est plus massive au bout, la hiking boot se reconnaît à ses crochets et à sa semelle. Une seule des deux suffit."
+   ],
+   "liste": [
+    {
+     "titre": "Fracap M120 Bold · 350 €",
+     "texte": "Veau noir, doublure cuir, semelle Vibram Commando, faite à la main en Italie. Le montage n'est pas indiqué sur la fiche."
+    },
+    {
+     "titre": "Paraboot Avoriaz · 540 €",
+     "texte": "Cuir lisse noir, cousu norvégien, doublée cuir, semelle de gomme, faite en France. 525 €* chez un revendeur."
+    },
+    {
+     "titre": "Danner Mountain Light Cascade Clovis · 470 $",
+     "texte": "Réf. 31528. Cuir pleine fleur, stitchdown, semelle Vibram 148 Kletterlift, faite à Portland. C'est le prix du site américain : pas de prix en euros relevé. Danner conseille une demi-pointure en dessous."
+    },
+    {
+     "titre": "Grenson Brady · 345 £",
+     "texte": "Cousu Goodyear, semelle de caoutchouc. Prix du site britannique, en livres."
+    },
+    {
+     "titre": "Détail, si tu veux",
+     "texte": "Sous 250 €, je n'ai lu aucun prix fiable aujourd'hui : la Meindl Island apparaît entre 239 et 279 € dans des résultats de recherche, à confirmer. La date de la Mountain Light et le « premier Gore-Tex » viennent de la marque et du site Heddels, pas d'un tiers indépendant."
+    }
+   ],
+   "photo": {
+    "src": "boots-hike.jpg",
+    "cap": "Des chaussures de marche à crochets, en daim brun et toile, sur une semelle crantée noire. L'étiquette Danner se voit sur la languette. Photo : ajay_suresh, CC BY 2.0"
+   },
+   "citation": "Retourne-la : la semelle crantée raconte toute l'histoire.",
+   "quiz": [
+    {
+     "q": "Vibram, à l'origine, c'est…",
+     "options": [
+      "Une membrane imperméable",
+      "La première semelle crantée en caoutchouc, en 1937",
+      "Un cuir gras américain"
+     ],
+     "bonne": 1,
+     "ok": "La Carrarmato de Vitale Bramani, 1937 : des crampons de caoutchouc à la place des clous.",
+     "ko": "Non. Vibram vient de Vitale Bramani, qui met au point en 1937 la semelle crantée en caoutchouc, la Carrarmato."
+    }
+   ]
+  },
+  {
+   "titre": "Mocassin",
+   "accroche": "La paire la plus facile des trois : pas de lacets, donc tout se joue sur la taille et sur la semelle.",
+   "chiffre": {
+    "v": "1936",
+    "t": "G.H. Bass lance les Weejuns dans le Maine, d'après une chaussure de pêcheurs norvégiens. Première publicité le 27 mai, 6,50 $ la paire."
+   },
+   "paras": [
+    "Un mocassin se reconnaît à deux choses : pas de lacets, et une couture en U sur le dessus du bout, le plateau. Ce qu'il porte en travers du pied te dit lequel c'est. Une bride avec une fente en losange : penny loafer. Des pampilles de cuir : tassel loafer. Une barre de métal : mocassin à mors.",
+    "L'histoire tient en trois dates. Vers 1930, à Aurland, en Norvège, une chaussure de pêcheurs perd ses lacets et gagne une bride. En 1936, G.H. Bass la fabrique aux États-Unis : ce sont les Weejuns. En 1953, Gucci la refait en noir, avec un mors de cheval, et elle entre dans les bureaux.",
+    "Le piège, c'est la taille. Sans lacets, rien ne rattrape une paire trop grande. À l'essayage, marche : le talon doit tenir, avec au plus un léger glissement qui s'estompera.",
+    "Pour l'hiver, regarde la semelle. En cuir, elle boit l'eau et accroche mal. Plusieurs modèles existent sur gomme : le Paraboot Reims, le Crockett & Jones Boston, le Weston 180 Léger. C'est la version à prendre si tu la portes d'octobre à mars."
+   ],
+   "tableau": {
+    "cols": [
+     "Ce que tu vois",
+     "C'est un…"
+    ],
+    "rows": [
+     [
+      "Bride à fente en losange",
+      "Penny loafer (Bass, 1936)"
+     ],
+     [
+      "Pampilles de cuir",
+      "Tassel loafer (Alden, 1950)"
+     ],
+     [
+      "Barre de métal",
+      "Mocassin à mors (Gucci, 1953)"
+     ],
+     [
+      "Rien du tout",
+      "Venetian"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Bexley Yale · 169 €",
+     "texte": "Penny loafer en cuir, semelle de cuir. Relevé fin novembre."
+    },
+    {
+     "titre": "Dr. Martens Adrian · 195 €",
+     "texte": "Mocassin à pampilles, réf. 14573001, cousu Goodyear, semelle à coussin d'air."
+    },
+    {
+     "titre": "Meermin penny loafer · 220 €",
+     "texte": "Veau, cousu Goodyear d'après la marque. Fabrication partagée entre l'Espagne et l'Asie. Relevé fin novembre."
+    },
+    {
+     "titre": "Sebago Classic Dan · 290 €*",
+     "texte": "Penny loafer noir à semelle de cuir, prix d'un revendeur."
+    },
+    {
+     "titre": "Paraboot Reims · 485 €",
+     "texte": "Cuir lisse noir, cousu norvégien, semelle de gomme, fait en France."
+    },
+    {
+     "titre": "Crockett & Jones Boston · 730 €*",
+     "texte": "Réf. 28363A, cousu Goodyear, semelle de gomme fine, Northampton. Vu à 695 € sur le site de la marque fin novembre."
+    },
+    {
+     "titre": "J.M. Weston 180 · 820 €",
+     "texte": "Veau noir, cousu Goodyear, semelle de cuir, fait à Limoges. Son nom vient des 180 opérations de fabrication, selon la maison. Le 180 Léger, cousu Blake sur gomme : 480 €. Relevés fin novembre."
+    },
+    {
+     "titre": "Détail, si tu veux",
+     "texte": "G.H. Bass vend le Weejuns Larson 97,98 $ sur son site américain ; je n'ai pas pu lire de prix en euros. L'Alden 986 en cordovan apparaît à 1 149 €* dans un résultat de recherche, non vérifié. La pièce glissée dans la fente du penny loafer vient d'étudiants américains des années 1950. Toute l'histoire : <a href='https://damienrsl.github.io/cours-mocassins-2/'>Le mocassin, 1 500 ans sans lacets</a>."
+    }
+   ],
+   "photo": {
+    "src": "penny.jpg",
+    "cap": "Un penny loafer brun : la bride en travers du pied et sa fente en losange. Photo : Robert Sheie, CC BY 2.0"
+   },
+   "citation": "Sans lacets, c'est la taille qui tient la chaussure.",
+   "quiz": [
+    {
+     "q": "Tu essaies un mocassin et ton talon sort à chaque pas. Tu fais quoi ?",
+     "options": [
+      "Je le prends, il va se faire",
+      "J'essaie une taille en dessous ou un autre modèle",
+      "Je serre plus fort"
+     ],
+     "bonne": 1,
+     "ok": "Sans lacets, rien ne rattrape une paire trop grande : le talon doit tenir dès l'essayage.",
+     "ko": "Non. Un mocassin n'a pas de lacets pour rattraper le jeu : si le talon sort franchement, ce n'est pas ta taille ou pas ta forme."
+    }
+   ]
+  },
+  {
+   "titre": "Derby",
+   "accroche": "La paire à lacets qui passe partout. Tout tient dans un détail : les pattes de lacets sont cousues par-dessus, pas par-dessous.",
+   "chiffre": {
+    "v": "1862",
+    "t": "première trace écrite du mot « derby » pour une chaussure. Le comte de Derby, le général Blücher : deux belles histoires, aucune preuve."
+   },
+   "paras": [
+    "Regarde les lacets. Sur un derby, les deux pattes qui portent les œillets sont cousues par-dessus l'avant de la chaussure : elles s'ouvrent comme deux volets. C'est le laçage ouvert. Sur un richelieu, elles sont cousues par-dessous et forment un V fermé. Le richelieu est jugé plus habillé.",
+    "Le derby vient du sport : dans les années 1850, c'est une botte de chasse. Il devient une chaussure de ville au début du XXe siècle. Son laçage laisse plus de réglage : d'après le Gentleman's Gazette, il peut être plus confortable pour un pied large ou un cou-de-pied haut.",
+    "Les mots piègent. En anglais, un derby se dit « blucher » ou « gibson ». Et Dr. Martens vend sa 1461 sous le nom « Oxford Shoes », alors que c'est un derby à trois œillets. Fie-toi au laçage, pas au nom.",
+    "Trois familles à reconnaître. Le bout uni, sans aucune couture devant. Le plateau, une couture en U sur le dessus, comme sur un mocassin : c'est le Golf de J.M. Weston. Le bout fleuri, avec ses perforations, qu'on appelle brogue."
+   ],
+   "liste": [
+    {
+     "titre": "Kleman Padror · 180 €*",
+     "texte": "Vachette pleine fleur, fabriqué à La Romagne, dans le Maine-et-Loire. Le derby de l'ancien uniforme de la SNCF, selon la fiche. Prix indicatif d'un revendeur, montage non lu."
+    },
+    {
+     "titre": "Dr. Martens 1461 Smooth · 185 €",
+     "texte": "Trois œillets, cuir lisse, semelle à coussin d'air, réf. 11838002. La version Made in England, cuir Quilon, cousue Goodyear à Wollaston : 230 €."
+    },
+    {
+     "titre": "Paraboot Michael · 485 €",
+     "texte": "Né en 1945. Bout rond, cousu norvégien, doublé cuir, semelle de gomme, fait en France."
+    },
+    {
+     "titre": "Paraboot Chambord · 485 €",
+     "texte": "Le modèle « golf » de Paraboot : couture à 45° sur la tige, cousu norvégien, fait en France. La marque le dit adapté aux pieds fins."
+    },
+    {
+     "titre": "Tricker's Bourton · 645 €*",
+     "texte": "Derby à bout fleuri, veau noir, prix d'un revendeur. Montage et semelle non confirmés aujourd'hui."
+    },
+    {
+     "titre": "J.M. Weston Golf · 890 €",
+     "texte": "Veau box noir, forme à plateau, cousu Goodyear, semelle de gomme tout-terrain, fait à Limoges."
+    },
+    {
+     "titre": "Détail, si tu veux",
+     "texte": "Sur les photos, le Michael a deux œillets et un plateau cousu ; la fiche officielle lue ne le dit pas. Le Red Wing Postman 101 apparaît à 379 €* ou 389 €, non vérifié. Church's Grafton : 1 070 €, relevé fin novembre. Meermin a des derbies en veau cousus Goodyear de 200 à 220 €, sans référence précise relevée."
+    }
+   ],
+   "photo": {
+    "src": "derby-blucher.jpg",
+    "cap": "Un derby noir à bout uni : les deux pattes à œillets sont cousues par-dessus l'avant, le laçage est ouvert. Photo : Wikipedia-ce, CC0"
+   },
+   "citation": "Pattes par-dessus : derby. Pattes par-dessous : richelieu.",
+   "quiz": [
+    {
+     "q": "La Dr. Martens 1461 s'appelle « Oxford Shoes » en anglais. C'est donc un richelieu ?",
+     "options": [
+      "Oui, c'est écrit dessus",
+      "Non : ses pattes de lacets sont cousues par-dessus, c'est un derby"
+     ],
+     "bonne": 1,
+     "ok": "Le nom ne compte pas : laçage ouvert, donc derby.",
+     "ko": "Non. Regarde le laçage, pas le nom : les pattes sont cousues par-dessus, c'est un derby."
+    }
+   ]
+  },
+  {
+   "titre": "Budgets",
+   "accroche": "Le prix achète un montage, un cuir et un pays de fabrication. Et l'occasion divise souvent la note par deux.",
+   "chiffre": {
+    "v": "41 %",
+    "t": "du prix neuf : un Paraboot Michael se demande autour de 200 € sur Vinted, contre 485 € en boutique (relevé du 30/11/2026)."
+   },
+   "paras": [
+    "L'occasion change le calcul. Sur Vinted, fin novembre, les prix demandés tournaient en médiane autour de 180 € pour une Paraboot, 225 € pour une Red Wing Iron Ranger, 245 € pour un Weston 180, 129 € pour une Meermin. Ce sont des prix demandés, pas des prix de vente.",
+    "Une paire cousue se répare, et c'est là que tout se joue. Un ressemelage coûte 210 à 230 € chez Crockett & Jones. Sur une annonce, regarde donc la semelle avant le reste : si elle est à refaire, ajoute ce prix.",
+    "À Tokyo, regarde Regal. Le penny loafer 2177 et le derby 2504, cousus Goodyear et faits au Japon, sont à 37 400 ¥ et 39 600 ¥, soit environ 214 € et 226 €. Haruta vend son mocassin 906 autour de 10 650 ¥, environ 61 €. Les maisons européennes, elles, sont plus chères là-bas : le Weston 180 est à 165 000 ¥, environ 942 €, contre 820 € en France."
+   ],
+   "note": "Médianes Vinted : page 1 du catalogue, filtrée sur le mot du titre, relevé du 30/11/2026. Elles mélangent tous les modèles d'une marque.",
+   "tableau": {
+    "cols": [
+     "Modèle",
+     "Neuf, puis Vinted"
+    ],
+    "rows": [
+     [
+      "Paraboot Michael",
+      "485 € → 200 €"
+     ],
+     [
+      "Red Wing Iron Ranger",
+      "419 € → 225 €"
+     ],
+     [
+      "J.M. Weston 180",
+      "820 € → 245 €"
+     ],
+     [
+      "Meermin",
+      "200 à 220 € → 129 €"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Détail, si tu veux",
+     "texte": "Cours du yen : 175,17 ¥ pour 1 € (BCE, 02/12/2026). Le prix Haruta vient de la presse japonaise de novembre 2025, pas du site de la marque. Depuis le 1er novembre 2026, la détaxe au Japon est un remboursement : tu paies le prix plein en magasin, puis tu es remboursé en quittant le pays."
+    }
+   ],
+   "photo": {
+    "src": "dm1461.jpg",
+    "cap": "Des Dr. Martens 1461 Made in England, couleur oxblood : trois œillets, laçage ouvert, surpiqûre jaune. Photo : Nick-D, CC BY-SA 4.0"
+   },
+   "citation": "Sur une annonce, lis la semelle avant le prix.",
+   "quiz": [
+    {
+     "q": "Une Paraboot à 200 € sur Vinted, semelle à refaire. Combien prévoir en tout ?",
+     "options": [
+      "200 €",
+      "Entre 350 et 430 €",
+      "Plus cher que le neuf"
+     ],
+     "bonne": 1,
+     "ok": "200 € plus un ressemelage, compté entre 150 et 230 € selon l'atelier : tu restes sous les 485 € du neuf.",
+     "ko": "Compte la paire plus le ressemelage : 200 € plus 150 à 230 € selon l'atelier, soit 350 à 430 €."
+    }
+   ]
+  },
+  {
+   "titre": "Test",
+   "accroche": "Cinq gestes en boutique ou sur une annonce, puis quatre questions pour vérifier que tout est resté.",
+   "chiffre": {
+    "v": "5",
+    "t": "gestes, dix minutes : de quoi juger n'importe laquelle des trois paires."
+   },
+   "paras": [
+    "Tu as maintenant de quoi regarder une paire comme quelqu'un du métier. L'ordre compte : d'abord le dessous, parce que le montage et la semelle décident de la durée de vie. Ensuite le cuir. Ensuite seulement le pied dedans.",
+    "Garde une règle pour les mots des fiches produit. Un fait se vérifie : « fabriqué à Limoges », « cousu Goodyear ». Une revendication vient de la marque : « leader mondial du cousu norvégien ». Un avis vient d'un blog ou d'un vendeur. Quand tu cites une paire, sache lequel des trois tu donnes."
+   ],
+   "liste": [
+    {
+     "titre": "1. Le dessous",
+     "texte": "Retourne la chaussure. Une couture qui fait le tour de la semelle : cousu. Une jonction lisse, sans fil : collé."
+    },
+    {
+     "titre": "2. Le bord",
+     "texte": "Cherche la trépointe, la bande de cuir entre la tige et la semelle. Des coutures visibles dehors, tout autour : norvégien."
+    },
+    {
+     "titre": "3. Le cuir",
+     "texte": "Des pores irréguliers sont bon signe. Un cuir trop lisse et uniforme peut être de la fleur corrigée."
+    },
+    {
+     "titre": "4. Le talon",
+     "texte": "Enfile et marche. Le talon doit tenir, avec au plus un léger glissement. Sur un mocassin, c'est le point qui décide."
+    },
+    {
+     "titre": "5. L'étiquette",
+     "texte": "Lis la référence, le pays de fabrication et le montage. Si le montage manque, pose la question."
+    }
+   ],
+   "photo": {
+    "src": "oxford-loake.jpg",
+    "cap": "Une paire de chaussures noires à lacets, des Loake Ledbury. Photo : Nick-D, CC BY-SA 4.0"
+   },
+   "citation": "Dessous, bord, cuir, talon, étiquette.",
+   "quiz": [
+    {
+     "q": "La photo de ce chapitre : derby ou richelieu ?",
+     "options": [
+      "Derby",
+      "Richelieu"
+     ],
+     "bonne": 1,
+     "ok": "Les pattes de lacets sont cousues par-dessous et forment un V fermé : richelieu.",
+     "ko": "Regarde les pattes de lacets : cousues par-dessous, en V fermé. C'est un richelieu."
+    },
+    {
+     "q": "Quel montage a ses coutures visibles à l'extérieur et équipe la Paraboot Michael ?",
+     "options": [
+      "Blake",
+      "Goodyear",
+      "Norvégien"
+     ],
+     "bonne": 2,
+     "ok": "Le norvégien : trépointe et coutures dehors. C'est le montage de Paraboot.",
+     "ko": "Non : c'est le norvégien. Le Blake n'a qu'une couture, cachée à l'intérieur."
+    },
+    {
+     "q": "Laquelle n'est PAS cousue ?",
+     "options": [
+      "Red Wing Iron Ranger",
+      "Timberland jaune",
+      "J.M. Weston Golf"
+     ],
+     "bonne": 1,
+     "ok": "La Timberland est fabriquée par injection : sa semelle est moulée, pas cousue.",
+     "ko": "L'Iron Ranger et le Golf sont cousus Goodyear. La Timberland jaune est fabriquée par injection."
+    },
+    {
+     "q": "Tu as environ 600 € pour les trois paires neuves. Quelle ligne tient dans le budget ?",
+     "options": [
+      "Iron Ranger, Reims, Michael",
+      "Dr. Martens 1460, Meermin penny, Kleman Padror",
+      "Avoriaz, Weston 180, Weston Golf"
+     ],
+     "bonne": 1,
+     "ok": "200 € + 220 € + 180 € = 600 €.",
+     "ko": "Refais l'addition : 1460 à 200 €, Meermin à 220 €, Padror à 180 €, soit 600 €. Les deux autres lignes dépassent 1 300 €."
+    }
+   ]
+  }
+ ]
+}
